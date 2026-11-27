@@ -4,6 +4,13 @@ A single-channel capacity meter and charger for **18650 Li-ion cells**, built ar
 
 The project includes a custom PCB, an enclosure, an assembled prototype, and Russian engineering documentation. Firmware source files are not included.
 
+## My Contribution
+
+I developed this project independently from the initial circuit design to the
+assembled device. I selected the components, designed the schematic and PCB,
+prepared the engineering documentation, and personally assembled and soldered
+the board.
+
 ## Block Diagram
 
 [![Functional block diagram](hardware/images/block-diagram.png)](hardware/images/block-diagram.png)
