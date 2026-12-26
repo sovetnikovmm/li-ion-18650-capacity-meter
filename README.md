@@ -58,6 +58,8 @@ The PCB measures **85 × 70 mm** and uses **two copper layers** with ground pour
 
 The enclosure has a base and removable lid, with openings for the battery, LCD, indicators, USB connector, and control button. The mechanical design specifies **FDM printing in ABS** and overall dimensions of **104.68 × 82 × 35.89 mm**. The PCB and display are secured with M3 fasteners and threaded inserts.
 
+Use the [device STEP model](fabrication/li-ion-18650-capacity-meter_device.stp) and the [device assembly drawing](docs/original-ru/li-ion-18650-capacity-meter_SP_board-drawing-device.pdf) as references for the enclosure. The [PCB STEP model](fabrication/li-ion-18650-capacity-meter.step) is a separate model of the board. The repository does not include STL or 3MF exports for the enclosure.
+
 ### Built Device
 
 [![Assembled device during charging](hardware/images/device-real.jpg)](hardware/images/device-real.jpg)
